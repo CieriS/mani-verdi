@@ -10,7 +10,8 @@
     "check": "astro check",
     "placeholders": "node scripts/generate-placeholders.mjs",
     "contrast": "node scripts/check-contrast.mjs",
-    "test": "playwright test"
+    "test": "playwright test",
+    "prepare": "git config core.hooksPath .githooks"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
