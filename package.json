@@ -10,6 +10,7 @@
     "check": "astro check",
     "placeholders": "node scripts/generate-placeholders.mjs",
     "contrast": "node scripts/check-contrast.mjs",
+    "test": "playwright test",
     "prepare": "git config core.hooksPath .githooks"
   },
   "dependencies": {
@@ -23,6 +24,8 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
+    "@axe-core/playwright": "^4.13.0",
+    "@playwright/test": "^1.64.1",
     "typescript": "^6.0.3"
   }
 }
